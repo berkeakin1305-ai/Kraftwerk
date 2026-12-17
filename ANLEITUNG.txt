@@ -1,0 +1,47 @@
+KRAFTWERK OFFLINE – SO KOMMT DIE APP AUF DEIN HANDY
+=====================================================
+
+Die App muss einmal im Internet liegen, damit dein Handy sie laden kann.
+Danach läuft sie komplett ohne Netz. Am einfachsten und kostenlos geht das mit GitHub Pages.
+
+A) EINMALIG INS NETZ STELLEN (am PC, ca. 10 Minuten)
+1. Auf github.com ein kostenloses Konto erstellen und anmelden.
+2. Oben rechts auf "+" > "New repository".
+   Name: kraftwerk   ·   "Public" auswählen   ·   "Create repository".
+3. Auf der neuen Seite auf "uploading an existing file" klicken.
+4. Die ZIP-Datei entpacken und ALLES aus dem Ordner (auch den Ordner "fonts")
+   in das Browserfenster ziehen. Unten auf "Commit changes" klicken.
+5. Im Repository oben auf "Settings" > links "Pages".
+   Bei "Branch" "main" und "/ (root)" wählen > "Save".
+6. 1–2 Minuten warten. Deine Adresse lautet dann:
+   https://DEIN-NAME.github.io/kraftwerk/
+
+B) AUFS IPHONE
+1. Die Adresse in SAFARI öffnen (nicht in einer anderen App).
+2. Teilen-Symbol (Quadrat mit Pfeil) > "Zum Home-Bildschirm" > "Hinzufügen".
+3. Die App EINMAL über das neue Symbol öffnen, solange du Internet hast,
+   und ein paar Sekunden warten. Fertig – ab jetzt geht sie auch ohne Netz.
+
+C) AUFS LENOVO-TABLET
+1. Die Adresse in Chrome öffnen.
+2. Menü (drei Punkte) > "App installieren" oder "Zum Startbildschirm hinzufügen".
+3. Einmal mit Internet öffnen, dann geht sie offline.
+
+GUT ZU WISSEN
+- Deine Daten (Gewichte, Trainings, Videos) bleiben auf dem jeweiligen Gerät.
+  Auf GitHub liegt nur die leere App, keine Daten von dir.
+- Daten zwischen Geräten übertragen: Tab "Körper" > "Daten als Datei sichern",
+  Datei aufs andere Gerät schicken > dort "Daten aus Datei laden".
+  So kommen auch deine Daten aus der Online-Version (claude.ai) aufs Handy.
+- Mach ab und zu eine Sicherung als Datei. Wenn du die App vom
+  Home-Bildschirm löschst, sind die Daten auf dem Gerät weg.
+- Videos: MP4 oder WebM. Am iPhone unter Einstellungen > Kamera > Formate
+  "Maximale Kompatibilität" wählen.
+- "Video ansehen" (YouTube) braucht Internet, alles andere nicht.
+
+UPDATE EINSPIELEN (wenn du eine neue Version bekommst)
+1. Auf GitHub in dein Repository "kraftwerk" gehen.
+2. "Add file" > "Upload files" > die neuen Dateien index.html und sw.js hineinziehen
+   (die alten werden ersetzt) > "Commit changes".
+3. Die App am Handy einmal mit Internet öffnen, schließen und wieder öffnen.
+   Deine Daten bleiben dabei erhalten.
